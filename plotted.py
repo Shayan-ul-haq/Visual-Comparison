@@ -1,0 +1,20 @@
+# Bar plot of R2 Scores
+plt.figure(figsize=(10, 6))
+sns.barplot(x=results_df.index, y=results_df["R2"])
+plt.title("R2 Score Comparison")
+plt.ylabel("R² Score")
+plt.xticks(rotation=15)
+plt.ylim(0, 1)
+plt.grid(True)
+plt.tight_layout()
+plt.show()
+
+# Bar plot of MSE
+plt.figure(figsize=(10, 6))
+sns.barplot(x=results_df.index, y=results_df["MSE"])
+plt.title("Mean Squared Error Comparison")
+plt.ylabel("MSE")
+plt.xticks(rotation=15)
+plt.grid(True)
+plt.tight_layout()
+plt.show()
